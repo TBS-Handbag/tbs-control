@@ -54,6 +54,7 @@ async function CutArea() {
                             nên chuyển {hint.count} lệnh sang.{' '}
                             <Link
                                 href={`/machines/${hint.from.id}`}
+                                prefetch={false}
                                 className="rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring font-semibold underline underline-offset-2"
                             >
                                 Xem {hint.from.name}
@@ -95,6 +96,7 @@ function MachineRow({ m }: { m: Machine }) {
         <li>
             <Link
                 href={`/machines/${m.id}`}
+                prefetch={false}
                 className={cn(
                     'flex flex-col gap-1.5 focus-visible:bg-main-tint shadow px-4 py-3 focus-visible:outline-none min-h-16',
                     // máy Nhàn rỗi: nền đỏ nhạt + vạch trái để nổi giữa danh sách; pl-3 + viền 4px = px-4 cho thẳng hàng chữ

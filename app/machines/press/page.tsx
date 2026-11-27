@@ -76,6 +76,7 @@ async function PressArea() {
                             <li key={m.id}>
                                 <Link
                                     href={`/machines/${m.id}`}
+                                    prefetch={false}
                                     aria-label={`${m.name}, ${STATUS_STYLE[status].label}, ${m.queue.length} lệnh chờ`}
                                     className={cn(
                                         'flex flex-col gap-1 px-3 py-2.5 border rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring w-full min-h-16',

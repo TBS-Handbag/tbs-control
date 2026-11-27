@@ -22,6 +22,7 @@ export function AreaCard({ href, title, meta, icon: Icon, counts }: Props) {
     return (
         <Link
             href={href}
+            prefetch={false}
             className="flex flex-col gap-4 bg-card p-4 border border-line rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring w-full"
         >
             <span className="flex items-center gap-3">
