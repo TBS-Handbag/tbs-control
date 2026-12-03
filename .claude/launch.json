@@ -1,6 +1,7 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "next-dev", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 3000 }
+    { "name": "next-dev", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 3000 },
+    { "name": "next-dev-proxy", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "env": { "NODE_USE_ENV_PROXY": "1" }, "port": 3000 }
   ]
 }
